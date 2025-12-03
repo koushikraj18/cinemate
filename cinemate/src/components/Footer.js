@@ -26,4 +26,3 @@ export const Footer = () => {
   )
 }
 
-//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
